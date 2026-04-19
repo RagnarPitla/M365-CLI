@@ -1,0 +1,38 @@
+{
+  "name": "m365-cli",
+  "version": "0.1.0",
+  "description": "Microsoft 365 CLI - Teams, Outlook, Calendar from your terminal",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "m365": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "lint": "eslint src/",
+    "test": "vitest"
+  },
+  "keywords": ["microsoft-365", "cli", "m365", "teams", "outlook", "graph-api"],
+  "author": "Ragnar Pitla",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "vitest": "^3.0.0"
+  },
+  "dependencies": {
+    "@azure/msal-node": "^2.16.0",
+    "@microsoft/microsoft-graph-client": "^3.0.0",
+    "chalk": "^5.4.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^13.0.0",
+    "conf": "^13.0.0",
+    "dotenv": "^16.4.0",
+    "isomorphic-fetch": "^3.0.0",
+    "open": "^10.1.0",
+    "ora": "^8.0.0"
+  }
+}
